@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "table-delta"
+version = "0.1.0"
+description = "Review keyed CSV changes as Markdown or JSON"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+table-delta = "table_delta:main"
+
+[tool.setuptools]
+py-modules = ["table_delta"]
